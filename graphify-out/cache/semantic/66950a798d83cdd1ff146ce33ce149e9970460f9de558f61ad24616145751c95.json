@@ -1,0 +1,1 @@
+{"nodes": [{"id": "snapshot_canvas_controls", "label": "Baseline image: canvas controls", "file_type": "image", "source_file": "e2e/tests/visual/visual-regression.spec.ts-snapshots/canvas-controls-chromium-darwin.png", "source_location": null, "source_url": null, "captured_at": null, "author": null, "contributor": null}], "edges": [], "hyperedges": []}

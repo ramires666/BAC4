@@ -1,0 +1,1027 @@
+{
+  "communities": {
+    "0": [
+      "accessibility_keyboard_navigation_spec",
+      "canvas_selection_spec",
+      "header_clear_all_spec",
+      "header_export_menu_spec",
+      "header_layout_menu_spec",
+      "header_level_selector_spec",
+      "header_title_editing_spec",
+      "integration_workflow_context_spec",
+      "pages_apppage",
+      "pages_apppage_apppage",
+      "pages_apppage_apppage_clearandreset",
+      "pages_apppage_apppage_connectnodes",
+      "pages_apppage_apppage_connectnodesviajs",
+      "pages_apppage_apppage_constructor",
+      "pages_apppage_apppage_createcomponentelement",
+      "pages_apppage_apppage_createcontainerdiagram",
+      "pages_apppage_apppage_createcontainerelement",
+      "pages_apppage_apppage_createelement",
+      "pages_apppage_apppage_createexternalsystemelement",
+      "pages_apppage_apppage_createpersonelement",
+      "pages_apppage_apppage_createsimplecontextdiagram",
+      "pages_apppage_apppage_createsystemelement",
+      "pages_apppage_apppage_exportandgetjson",
+      "pages_apppage_apppage_getstate",
+      "pages_apppage_apppage_importfromfile",
+      "pages_apppage_apppage_prepareforvisualtest",
+      "pages_apppage_apppage_selectedgeandverify",
+      "pages_apppage_apppage_selectnodeandverify",
+      "pages_apppage_apppage_verifyelementcount",
+      "pages_apppage_apppage_verifylevel",
+      "pages_basepage",
+      "pages_basepage_basepage",
+      "pages_basepage_basepage_clearlocalstorage",
+      "pages_basepage_basepage_constructor",
+      "pages_basepage_basepage_getlocalstorageitem",
+      "pages_basepage_basepage_navigate",
+      "pages_basepage_basepage_screenshot",
+      "pages_basepage_basepage_setlocalstorageitem",
+      "pages_basepage_basepage_setupdialogaccept",
+      "pages_basepage_basepage_setupdialogdismiss",
+      "pages_basepage_basepage_wait",
+      "pages_basepage_basepage_waitforappready",
+      "pages_canvaspage",
+      "pages_canvaspage_edgeinfo",
+      "pages_canvaspage_nodeinfo",
+      "pages_headerpage",
+      "pages_propertiespanelpage",
+      "pages_toolbarpage",
+      "pages_toolbarpage_elementtype",
+      "properties_panel_delete_spec",
+      "properties_panel_element_editing_spec",
+      "properties_panel_relationship_editing_spec",
+      "smoke_smoke_spec",
+      "toolbar_drag_drop_spec",
+      "toolbar_element_visibility_spec"
+    ],
+    "1": [
+      "blog_post_bac4_standalone",
+      "blog_post_c4_model",
+      "blog_post_c4_plantuml",
+      "blog_post_code_level",
+      "blog_post_component",
+      "blog_post_component_level",
+      "blog_post_container",
+      "blog_post_container_level",
+      "blog_post_context_level",
+      "blog_post_external_system",
+      "blog_post_html_export",
+      "blog_post_html_to_image",
+      "blog_post_json_export",
+      "blog_post_localstorage",
+      "blog_post_markdown_export",
+      "blog_post_mermaid_export",
+      "blog_post_person",
+      "blog_post_plantuml",
+      "blog_post_plantuml_export",
+      "blog_post_png_export",
+      "blog_post_react_flow",
+      "blog_post_simon_brown",
+      "blog_post_software_system",
+      "blog_post_svg_export",
+      "blog_post_zustand",
+      "development_properties_panel",
+      "development_store_js",
+      "development_update_element",
+      "development_update_relationship",
+      "development_use_local_storage_js",
+      "hld_json_guide_ai",
+      "hld_json_guide_bac4_json_format",
+      "hld_json_guide_components_array",
+      "hld_json_guide_containers_array",
+      "hld_json_guide_external_systems_array",
+      "hld_json_guide_high_level_design",
+      "hld_json_guide_metadata",
+      "hld_json_guide_people_array",
+      "hld_json_guide_relationships_array",
+      "hld_json_guide_systems_array"
+    ],
+    "2": [
+      "app_component",
+      "bac4_component_architecture_image",
+      "buildstandalone_script",
+      "c4node_component",
+      "exportutils_module",
+      "header_component",
+      "index_html",
+      "layoututils_module",
+      "main_entry",
+      "propertiespanel_component",
+      "readme_bac4_standalone",
+      "readme_c4_code_level",
+      "readme_c4_component_level",
+      "readme_c4_container_level",
+      "readme_c4_context_level",
+      "readme_drawio_export",
+      "readme_json_export",
+      "readme_mermaid_export",
+      "readme_plantuml_export",
+      "readme_react_19",
+      "readme_react_flow_12",
+      "readme_structurizr_export",
+      "readme_zustand_4",
+      "store_module",
+      "structurizr_integration_export_function",
+      "structurizr_integration_import_function",
+      "structurizrutils_module",
+      "test_structurizr_conversion_script",
+      "toolbar_component",
+      "uselocalstorage_hook"
+    ],
+    "3": [
+      "package",
+      "package_dependencies",
+      "package_dependencies_file_saver",
+      "package_dependencies_html_to_image",
+      "package_dependencies_lucide_react",
+      "package_dependencies_react",
+      "package_dependencies_react_dom",
+      "package_dependencies_xyflow_react",
+      "package_dependencies_zustand",
+      "package_devdependencies",
+      "package_devdependencies_autoprefixer",
+      "package_devdependencies_eslint",
+      "package_devdependencies_eslint_js",
+      "package_devdependencies_eslint_plugin_react_hooks",
+      "package_devdependencies_eslint_plugin_react_refresh",
+      "package_devdependencies_globals",
+      "package_devdependencies_postcss",
+      "package_devdependencies_tailwindcss",
+      "package_devdependencies_types_react",
+      "package_devdependencies_types_react_dom",
+      "package_devdependencies_vite",
+      "package_devdependencies_vitejs_plugin_react",
+      "package_name",
+      "package_private",
+      "package_scripts",
+      "package_scripts_build_standalone",
+      "package_scripts_lint",
+      "package_type",
+      "package_version"
+    ],
+    "4": [
+      "pages_propertiespanelpage_propertiespanelpage",
+      "pages_propertiespanelpage_propertiespanelpage_clickdelete",
+      "pages_propertiespanelpage_propertiespanelpage_close",
+      "pages_propertiespanelpage_propertiespanelpage_constructor",
+      "pages_propertiespanelpage_propertiespanelpage_deleteandcancel",
+      "pages_propertiespanelpage_propertiespanelpage_deleteandconfirm",
+      "pages_propertiespanelpage_propertiespanelpage_getarrowdirection",
+      "pages_propertiespanelpage_propertiespanelpage_getdescription",
+      "pages_propertiespanelpage_propertiespanelpage_getedgedescription",
+      "pages_propertiespanelpage_propertiespanelpage_getedgetechnology",
+      "pages_propertiespanelpage_propertiespanelpage_getelementtype",
+      "pages_propertiespanelpage_propertiespanelpage_getlinestyle",
+      "pages_propertiespanelpage_propertiespanelpage_getname",
+      "pages_propertiespanelpage_propertiespanelpage_gettags",
+      "pages_propertiespanelpage_propertiespanelpage_gettechnology",
+      "pages_propertiespanelpage_propertiespanelpage_hasallelementfields",
+      "pages_propertiespanelpage_propertiespanelpage_hasallrelationshipfields",
+      "pages_propertiespanelpage_propertiespanelpage_isshowingelementproperties",
+      "pages_propertiespanelpage_propertiespanelpage_isshowingplaceholder",
+      "pages_propertiespanelpage_propertiespanelpage_isshowingrelationshipproperties",
+      "pages_propertiespanelpage_propertiespanelpage_isvisible",
+      "pages_propertiespanelpage_propertiespanelpage_setarrowdirection",
+      "pages_propertiespanelpage_propertiespanelpage_setdescription",
+      "pages_propertiespanelpage_propertiespanelpage_setedgedescription",
+      "pages_propertiespanelpage_propertiespanelpage_setedgetechnology",
+      "pages_propertiespanelpage_propertiespanelpage_setlinestyle",
+      "pages_propertiespanelpage_propertiespanelpage_setname",
+      "pages_propertiespanelpage_propertiespanelpage_settags",
+      "pages_propertiespanelpage_propertiespanelpage_settechnology"
+    ],
+    "5": [
+      "components_header",
+      "components_header_header",
+      "test_structurizr_conversion",
+      "test_structurizr_conversion_samplebac4model",
+      "utils_exportutils",
+      "utils_exportutils_escapexml",
+      "utils_exportutils_exportasdrawio",
+      "utils_exportutils_exportashtml",
+      "utils_exportutils_exportaspng",
+      "utils_exportutils_exportassvg",
+      "utils_exportutils_findelementbyid",
+      "utils_exportutils_generatedrawio",
+      "utils_exportutils_generatemarkdown",
+      "utils_exportutils_generatemermaid",
+      "utils_exportutils_generateplantuml",
+      "utils_exportutils_getdrawioedgestyle",
+      "utils_exportutils_getdrawiostyle",
+      "utils_exportutils_markdowntohtml",
+      "utils_exportutils_sanitizeid",
+      "utils_layoututils",
+      "utils_layoututils_applycircularlayout",
+      "utils_layoututils_applyforcelayout",
+      "utils_layoututils_applygridlayout",
+      "utils_layoututils_applyhierarchicallayout",
+      "utils_layoututils_snaptogrid",
+      "utils_structurizrutils",
+      "utils_structurizrutils_exporttostructurizr",
+      "utils_structurizrutils_importfromstructurizr"
+    ],
+    "6": [
+      "e2e_package",
+      "e2e_package_description",
+      "e2e_package_devdependencies",
+      "e2e_package_devdependencies_axe_core_playwright",
+      "e2e_package_devdependencies_playwright_test",
+      "e2e_package_devdependencies_serve",
+      "e2e_package_devdependencies_types_node",
+      "e2e_package_devdependencies_typescript",
+      "e2e_package_name",
+      "e2e_package_scripts",
+      "e2e_package_scripts_report",
+      "e2e_package_scripts_test",
+      "e2e_package_scripts_test_a11y",
+      "e2e_package_scripts_test_canvas",
+      "e2e_package_scripts_test_debug",
+      "e2e_package_scripts_test_headed",
+      "e2e_package_scripts_test_header",
+      "e2e_package_scripts_test_integration",
+      "e2e_package_scripts_test_persistence",
+      "e2e_package_scripts_test_properties",
+      "e2e_package_scripts_test_smoke",
+      "e2e_package_scripts_test_toolbar",
+      "e2e_package_scripts_test_ui",
+      "e2e_package_scripts_test_update_snapshots",
+      "e2e_package_scripts_test_visual",
+      "e2e_package_version"
+    ],
+    "7": [
+      "pages_canvaspage_canvaspage",
+      "pages_canvaspage_canvaspage_arecontrolsvisible",
+      "pages_canvaspage_canvaspage_constructor",
+      "pages_canvaspage_canvaspage_createedge",
+      "pages_canvaspage_canvaspage_deselectall",
+      "pages_canvaspage_canvaspage_dragnode",
+      "pages_canvaspage_canvaspage_fitview",
+      "pages_canvaspage_canvaspage_getallnodelabels",
+      "pages_canvaspage_canvaspage_getedge",
+      "pages_canvaspage_canvaspage_getedgecount",
+      "pages_canvaspage_canvaspage_getedgelabel",
+      "pages_canvaspage_canvaspage_getnode",
+      "pages_canvaspage_canvaspage_getnodebylabel",
+      "pages_canvaspage_canvaspage_getnodecount",
+      "pages_canvaspage_canvaspage_getviewporttransform",
+      "pages_canvaspage_canvaspage_isempty",
+      "pages_canvaspage_canvaspage_isminimapvisible",
+      "pages_canvaspage_canvaspage_isnodeselected",
+      "pages_canvaspage_canvaspage_pan",
+      "pages_canvaspage_canvaspage_selectedge",
+      "pages_canvaspage_canvaspage_selectnode",
+      "pages_canvaspage_canvaspage_toggleinteractivemode",
+      "pages_canvaspage_canvaspage_waitforstability",
+      "pages_canvaspage_canvaspage_zoomin",
+      "pages_canvaspage_canvaspage_zoomout",
+      "pages_canvaspage_canvaspage_zoomwithwheel"
+    ],
+    "8": [
+      "add_elements_panel",
+      "c4_context_level",
+      "c4_level_selector",
+      "c4_modelling_tool",
+      "canvas_area",
+      "control_panel",
+      "delete_element_button",
+      "dragging_node_updates_position_error_context",
+      "dragging_node_updates_position_screenshot",
+      "error_context_properties_panel_delete_5975f_confirmation_dialog",
+      "error_context_properties_panel_delete_6bfaa_confirmation_dialog",
+      "external_system_element",
+      "level_selector",
+      "mini_map",
+      "node_displays_name_error_context",
+      "node_displays_name_screenshot",
+      "node_shows_selection_ring_error_context",
+      "node_shows_selection_ring_screenshot",
+      "person_element",
+      "properties_panel",
+      "react_flow",
+      "software_system_element",
+      "software_system_node",
+      "test_failed_1_properties_panel_delete_543d6_changes_based_on_selection_screenshot",
+      "test_failed_1_properties_panel_delete_5975f_confirmation_dialog_screenshot"
+    ],
+    "9": [
+      "pages_headerpage_headerpage",
+      "pages_headerpage_headerpage_applycircularlayout",
+      "pages_headerpage_headerpage_applyforcedirectedlayout",
+      "pages_headerpage_headerpage_applygridlayout",
+      "pages_headerpage_headerpage_applyhierarchicallayout",
+      "pages_headerpage_headerpage_canceltitleedit",
+      "pages_headerpage_headerpage_clearallandconfirm",
+      "pages_headerpage_headerpage_clickclearall",
+      "pages_headerpage_headerpage_closeexportmenu",
+      "pages_headerpage_headerpage_constructor",
+      "pages_headerpage_headerpage_edittitle",
+      "pages_headerpage_headerpage_edittitlewithblur",
+      "pages_headerpage_headerpage_exportjson",
+      "pages_headerpage_headerpage_exportplantuml",
+      "pages_headerpage_headerpage_exportstructurizr",
+      "pages_headerpage_headerpage_getavailablelevels",
+      "pages_headerpage_headerpage_getcurrentlevel",
+      "pages_headerpage_headerpage_gettitle",
+      "pages_headerpage_headerpage_importfile",
+      "pages_headerpage_headerpage_isexportmenuopen",
+      "pages_headerpage_headerpage_istitleediting",
+      "pages_headerpage_headerpage_openexportmenu",
+      "pages_headerpage_headerpage_openlayoutmenu",
+      "pages_headerpage_headerpage_selectlevel",
+      "pages_headerpage_headerpage_starttitleedit"
+    ],
+    "10": [
+      "components_c4node",
+      "components_c4node_c4node",
+      "components_propertiespanel",
+      "components_propertiespanel_propertiespanel",
+      "components_toolbar",
+      "components_toolbar_toolbar",
+      "hooks_uselocalstorage",
+      "hooks_uselocalstorage_clearlocalstorage",
+      "hooks_uselocalstorage_sanitizeelement",
+      "hooks_uselocalstorage_sanitizemodel",
+      "hooks_uselocalstorage_sanitizerelationship",
+      "hooks_uselocalstorage_uselocalstorage",
+      "src_app",
+      "src_app_app",
+      "src_app_getoptimalhandles",
+      "src_app_nodetypes",
+      "src_main",
+      "src_store",
+      "src_store_getpropertyname",
+      "src_store_usestore"
+    ],
+    "11": [
+      "e2e_tsconfig",
+      "e2e_tsconfig_compileroptions",
+      "e2e_tsconfig_compileroptions_baseurl",
+      "e2e_tsconfig_compileroptions_declaration",
+      "e2e_tsconfig_compileroptions_esmoduleinterop",
+      "e2e_tsconfig_compileroptions_forceconsistentcasinginfilenames",
+      "e2e_tsconfig_compileroptions_module",
+      "e2e_tsconfig_compileroptions_moduleresolution",
+      "e2e_tsconfig_compileroptions_outdir",
+      "e2e_tsconfig_compileroptions_paths",
+      "e2e_tsconfig_compileroptions_resolvejsonmodule",
+      "e2e_tsconfig_compileroptions_rootdir",
+      "e2e_tsconfig_compileroptions_skiplibcheck",
+      "e2e_tsconfig_compileroptions_strict",
+      "e2e_tsconfig_compileroptions_target",
+      "e2e_tsconfig_exclude",
+      "e2e_tsconfig_include",
+      "e2e_tsconfig_paths_fixtures",
+      "e2e_tsconfig_paths_helpers",
+      "e2e_tsconfig_paths_pages"
+    ],
+    "12": [
+      "header_import_spec",
+      "helpers_fixture_helpers",
+      "helpers_fixture_helpers_cleanuptempfiles",
+      "helpers_fixture_helpers_clearmodelfromlocalstorage",
+      "helpers_fixture_helpers_countmodelelements",
+      "helpers_fixture_helpers_createcontainermodel",
+      "helpers_fixture_helpers_createcontextmodel",
+      "helpers_fixture_helpers_createemptymodel",
+      "helpers_fixture_helpers_createstructurizrmodel",
+      "helpers_fixture_helpers_createtempimportfile",
+      "helpers_fixture_helpers_fixtureexists",
+      "helpers_fixture_helpers_fixtures_path",
+      "helpers_fixture_helpers_getmodelfromlocalstorage",
+      "helpers_fixture_helpers_importmodelvialocalstorage",
+      "helpers_fixture_helpers_isvalidmodel",
+      "helpers_fixture_helpers_loadfixture",
+      "helpers_fixture_helpers_savefixture",
+      "helpers_fixture_helpers_setuptestmodel",
+      "integration_import_export_cycle_spec"
+    ],
+    "13": [
+      "canvas_edge_creation_spec",
+      "canvas_node_interactions_spec",
+      "canvas_pan_zoom_spec",
+      "helpers_canvas_helpers",
+      "helpers_canvas_helpers_createedgebetweenhandles",
+      "helpers_canvas_helpers_edgeinfo",
+      "helpers_canvas_helpers_findnodebylabel",
+      "helpers_canvas_helpers_getalledgesinfo",
+      "helpers_canvas_helpers_getallnodesinfo",
+      "helpers_canvas_helpers_getcanvasbounds",
+      "helpers_canvas_helpers_getedgeinfo",
+      "helpers_canvas_helpers_getnodehandles",
+      "helpers_canvas_helpers_getnodeinfo",
+      "helpers_canvas_helpers_getviewporttransform",
+      "helpers_canvas_helpers_iscanvasempty",
+      "helpers_canvas_helpers_nodeinfo",
+      "helpers_canvas_helpers_pancanvas",
+      "helpers_canvas_helpers_zoomcanvas"
+    ],
+    "14": [
+      "helpers_test_helpers",
+      "helpers_test_helpers_acceptrestoredialog",
+      "helpers_test_helpers_capturedownload",
+      "helpers_test_helpers_clearandreload",
+      "helpers_test_helpers_createpersonelement",
+      "helpers_test_helpers_createsystemelement",
+      "helpers_test_helpers_createtwoconnectednodes",
+      "helpers_test_helpers_dismissrestoredialog",
+      "helpers_test_helpers_getedgecount",
+      "helpers_test_helpers_getmodelfromlocalstorage",
+      "helpers_test_helpers_getnodecount",
+      "helpers_test_helpers_setmodelinlocalstorage",
+      "helpers_test_helpers_verifyelementcounts",
+      "helpers_test_helpers_waitforanimations",
+      "helpers_test_helpers_waitforcanvasready",
+      "persistence_local_storage_spec"
+    ],
+    "15": [
+      "accessibility_a11y_audit_spec",
+      "accessibility_focus_management_spec",
+      "helpers_accessibility_helpers",
+      "helpers_accessibility_helpers_a11yresults",
+      "helpers_accessibility_helpers_a11yviolation",
+      "helpers_accessibility_helpers_assertnoa11yviolations",
+      "helpers_accessibility_helpers_checkbuttonaccessibility",
+      "helpers_accessibility_helpers_checkcolorcontrast",
+      "helpers_accessibility_helpers_checkformlabels",
+      "helpers_accessibility_helpers_checklandmarks",
+      "helpers_accessibility_helpers_getviolationsbyimpact",
+      "helpers_accessibility_helpers_hasfocusindicator",
+      "helpers_accessibility_helpers_runa11yaudit",
+      "helpers_accessibility_helpers_testtabsequence"
+    ],
+    "16": [
+      "empty_canvas_chromium_darwin_image",
+      "export_menu_open_chromium_darwin_image",
+      "header_chromium_darwin_image",
+      "layout_menu_open_chromium_darwin_image",
+      "node_component_chromium_darwin_image",
+      "node_container_chromium_darwin_image",
+      "node_external_system_chromium_darwin_image",
+      "node_person_chromium_darwin_image",
+      "node_selected_chromium_darwin_image",
+      "node_system_chromium_darwin_image",
+      "properties_panel_element_chromium_darwin_image",
+      "visual_regression_spec_file"
+    ],
+    "17": [
+      "error_context_c4_context_diagram_level",
+      "error_context_c4_modelling_tool",
+      "error_context_canvas_controls",
+      "error_context_external_system_element",
+      "error_context_person_element",
+      "error_context_react_flow_attribution",
+      "error_context_software_system_element",
+      "snapshot_canvas_controls",
+      "snapshot_context_diagram",
+      "snapshot_edge_solid",
+      "test_failed_edge_dotted_style",
+      "test_failed_panel_with_element_selected"
+    ],
+    "18": [
+      "build_standalone",
+      "build_standalone_assetspath",
+      "build_standalone_dirname",
+      "build_standalone_distpath",
+      "build_standalone_filename",
+      "build_standalone_files",
+      "build_standalone_hasinlinecss",
+      "build_standalone_html",
+      "build_standalone_indexpath",
+      "build_standalone_outputpath"
+    ],
+    "19": [
+      "pages_toolbarpage_toolbarpage",
+      "pages_toolbarpage_toolbarpage_constructor",
+      "pages_toolbarpage_toolbarpage_dragelementtocanvas",
+      "pages_toolbarpage_toolbarpage_getcurrentleveldisplay",
+      "pages_toolbarpage_toolbarpage_getelement",
+      "pages_toolbarpage_toolbarpage_getquicktipscontent",
+      "pages_toolbarpage_toolbarpage_getvisibleelementtypes",
+      "pages_toolbarpage_toolbarpage_iselementvisible",
+      "pages_toolbarpage_toolbarpage_isquicktipsvisible",
+      "pages_toolbarpage_toolbarpage_verifyelementsforlevel"
+    ],
+    "20": [
+      "toolbar",
+      "toolbar_code_chromium_darwin_snapshot",
+      "toolbar_component_chromium_darwin_snapshot",
+      "toolbar_container_chromium_darwin_snapshot",
+      "toolbar_context_chromium_darwin_snapshot",
+      "visual_visual_regression_spec"
+    ],
+    "21": [
+      "bac4standalone_html",
+      "e2e_axe_core",
+      "e2e_playwright",
+      "e2e_readme",
+      "e2etests_workflow"
+    ],
+    "22": [
+      "development_app_jsx",
+      "development_handle_nodes_change"
+    ],
+    "23": [
+      "development_c4node",
+      "development_node_resizer"
+    ],
+    "24": [
+      "scripts_generate_architecture_diagram",
+      "scripts_generate_architecture_diagram_generatearchitecturediagram"
+    ],
+    "25": [
+      "023ecdb7db3f28de26368be4ce85fd02c13cb64d_image"
+    ],
+    "26": [
+      "03e1a88a928026ae6037d4947df1a0f345b649d3_image"
+    ],
+    "27": [
+      "0651f3212b02983648b61d3fabab79c23d795b2b_image"
+    ],
+    "28": [
+      "0688fd7254ddb0eb2056eb427fbf858414f2ec81_image"
+    ],
+    "29": [
+      "076904b7301f56e0dad81486b7a7c1e5598620b2_image"
+    ],
+    "30": [
+      "086f5d737245452d0ecfbfa450ff389571864dd6_image"
+    ],
+    "31": [
+      "0a90544f64252c10449ac66f602ee2cb0e0a7585_image"
+    ],
+    "32": [
+      "0c7b4cfbf8b721526e1a586b11e1c1f7ef3181a0_image"
+    ],
+    "33": [
+      "0cb4d25e34ec0185cbe286fbebf8c8b0e2a7eb51_image"
+    ],
+    "34": [
+      "16c26635c5b8e1a365734f939f4c1be2b0aba5ec_image"
+    ],
+    "35": [
+      "1908a1825d3a6dabe9e08d7e5cc539e87ee7eb4b_image"
+    ],
+    "36": [
+      "260577120aa8ada18d6b93807cd7ada80341025a_image"
+    ],
+    "37": [
+      "2adfe350202b982b6f7839dd5ab5019d71a46d69_image"
+    ],
+    "38": [
+      "2d3685520ea843d585f7d5f992d7e43498904986_image"
+    ],
+    "39": [
+      "37643ff5465dac701567b7017d9d8f4834f042ee_image"
+    ],
+    "40": [
+      "393238b4de6b9afd7d743828cefd40001a4ad8a9_image"
+    ],
+    "41": [
+      "3cb379404142f3dfb4ce302e62ac56bf0fc87af5_image"
+    ],
+    "42": [
+      "3fcda92823ee430c111f9d7f7707e7ec9601b16c_image"
+    ],
+    "43": [
+      "4b4b8d76443bf8999144df3437dae4489af8b102_image"
+    ],
+    "44": [
+      "4fb1b7e4a2efe5381e58481885e2a0c488141a91_image"
+    ],
+    "45": [
+      "520b3e78374a1dc0a29efea79d0b673c060da227_image"
+    ],
+    "46": [
+      "525732c154201ef29dd1aca3fa1e84b7d8fe1604_image"
+    ],
+    "47": [
+      "542e12dc50d1d39a7608327e073f3a556d44a34d_image"
+    ],
+    "48": [
+      "5959584ca70262a71a7a4089733b2a62cfa9b767_image"
+    ],
+    "49": [
+      "59c9888f4371d49567cc1f37122209e08dd0a337_image"
+    ],
+    "50": [
+      "5d440614aa20be5a21ddb05d7741393636c956c3_image"
+    ],
+    "51": [
+      "64e9fc0c1d5b81acb72e56309cc75e01bb140091_image"
+    ],
+    "52": [
+      "667ab8cb34a1b9234fe01bc9e528b016d070c702_image"
+    ],
+    "53": [
+      "67154205710aeb80a1012f27100977b7312a18d4_image"
+    ],
+    "54": [
+      "7787ff9798c8fc703fbe9ece01f04e2d8b9e2161_image"
+    ],
+    "55": [
+      "83988191f79454a0bd6d72d32619c5c5bc7d4453_image"
+    ],
+    "56": [
+      "8c703efff7fb421cba8d7a684f5d45fc7bd7be03_image"
+    ],
+    "57": [
+      "8d76107c8c833c34e6006c5b4a321030db21ac88_image"
+    ],
+    "58": [
+      "8fb868287254812c53a92a1ab46445d462b08976_image"
+    ],
+    "59": [
+      "90df7f1caa649c089c59f8f33539c47068c53f87_image"
+    ],
+    "60": [
+      "9482481846483ee99f7d09030583a3668095e8cb_image"
+    ],
+    "61": [
+      "a2cdad76256102683b8b1d939c67cd0ff50ff0d0_image"
+    ],
+    "62": [
+      "a412328cb3c54856974202e413668bbbbcf771c7_image"
+    ],
+    "63": [
+      "a712670b05aef7856308084d81e6993a92cc427a_image"
+    ],
+    "64": [
+      "ac90c96e3e3276f84fbc6199ff4c2a94043e3c87_image"
+    ],
+    "65": [
+      "b2e22adb6b868e7dd2b165ddcd68c2e509328082_image"
+    ],
+    "66": [
+      "bb995739ff9a01a3086cfab9d31dab25ba27b8a1_image"
+    ],
+    "67": [
+      "bba8a50f78b75185854d43ffddc70ba8fde3c86b_image"
+    ],
+    "68": [
+      "c34764cb3a7c44ffe4fa58a056aeb6fe4df7bc59_image"
+    ],
+    "69": [
+      "c3c19d8e35d86221ccfb0b993428ec501ed10b01_image"
+    ],
+    "70": [
+      "canvas_controls_chromium_darwin_image"
+    ],
+    "71": [
+      "cd6f4d948203b61bae7432574c0372fad41a1794_image"
+    ],
+    "72": [
+      "cef332a77171f48b761a35ca8fefb06762cbb9f0_image"
+    ],
+    "73": [
+      "context_diagram_chromium_darwin_image"
+    ],
+    "74": [
+      "da7d0d33ef34f1b569a1033841db977bed016e4a_image"
+    ],
+    "75": [
+      "dc364c4e8c8386096067c9316f5e311560d3430f_image"
+    ],
+    "76": [
+      "dd00630fa1bd703a1f38924e8679e38ad0c9c9b8_image"
+    ],
+    "77": [
+      "deee1b3342f44dbd371fcf22d181002a9b65271f_image"
+    ],
+    "78": [
+      "df674c093f06a5ea96c5870f42e72c35d09f1652_image"
+    ],
+    "79": [
+      "e2e_playwright_config"
+    ],
+    "80": [
+      "e2efe841f6c144da99b48d95ca02aeee821141fa_image"
+    ],
+    "81": [
+      "e416bc9e8280ce621eaba0bd6cddf025a3647da0_image"
+    ],
+    "82": [
+      "e8a51531be620e23eab2d0d836cedeb7f86169ca_image"
+    ],
+    "83": [
+      "e95067016c97f69c9e09ded5ed79d9c87d91aed1_image"
+    ],
+    "84": [
+      "edge_solid_chromium_darwin_image"
+    ],
+    "85": [
+      "ef5190a3c0442fc6d1eb039d861b8f6614c8aa6d_image"
+    ],
+    "86": [
+      "ef6d196b3b34c53dfb057c35b1e6da177b663c40_image"
+    ],
+    "87": [
+      "eslint_config"
+    ],
+    "88": [
+      "f0a68f67a8c5175689283cac9d4adc48b79ad511_image"
+    ],
+    "89": [
+      "f10f5e64a3290f232d6a54461b260f1b4728904b_image"
+    ],
+    "90": [
+      "f55a61c2ee999f61e55c65ecc6150e6caf4edf82_image"
+    ],
+    "91": [
+      "f7c1e567789e13d6729e3f60a2a51326b7cf9c44_image"
+    ],
+    "92": [
+      "f7c6f148a38dc59d4c1331522c192c7771b68eb2_image"
+    ],
+    "93": [
+      "fc62e7434ee3aa8c40810262130ea2c8c5f70ed6_image"
+    ],
+    "94": [
+      "postcss_config"
+    ],
+    "95": [
+      "properties_panel_element_actual"
+    ],
+    "96": [
+      "properties_panel_element_chromium_darwin_screenshot"
+    ],
+    "97": [
+      "properties_panel_element_diff"
+    ],
+    "98": [
+      "properties_panel_element_expected"
+    ],
+    "99": [
+      "react_svg"
+    ],
+    "100": [
+      "readme_file_saver"
+    ],
+    "101": [
+      "readme_html_to_image"
+    ],
+    "102": [
+      "readme_lucide_react"
+    ],
+    "103": [
+      "readme_tailwind_css_3"
+    ],
+    "104": [
+      "readme_vite_7"
+    ],
+    "105": [
+      "structurizr_integration_document"
+    ],
+    "106": [
+      "tailwind_config"
+    ],
+    "107": [
+      "toolbar_code_chromium_darwin_screenshot"
+    ],
+    "108": [
+      "toolbar_component_chromium_darwin_screenshot"
+    ],
+    "109": [
+      "toolbar_container_chromium_darwin_screenshot"
+    ],
+    "110": [
+      "toolbar_context_chromium_darwin_screenshot"
+    ],
+    "111": [
+      "vite_config"
+    ],
+    "112": [
+      "vite_svg"
+    ]
+  },
+  "cohesion": {
+    "0": 0.06060606060606061,
+    "1": 0.05512820512820513,
+    "2": 0.08735632183908046,
+    "3": 0.06896551724137931,
+    "4": 0.07142857142857142,
+    "5": 0.14814814814814814,
+    "6": 0.07692307692307693,
+    "7": 0.10461538461538461,
+    "8": 0.14333333333333334,
+    "9": 0.11,
+    "10": 0.18421052631578946,
+    "11": 0.1,
+    "12": 0.1695906432748538,
+    "13": 0.17647058823529413,
+    "14": 0.18333333333333332,
+    "15": 0.25274725274725274,
+    "16": 0.16666666666666666,
+    "17": 0.16666666666666666,
+    "18": 0.2,
+    "19": 0.26666666666666666,
+    "20": 0.5333333333333333,
+    "21": 0.5,
+    "22": 1.0,
+    "23": 1.0,
+    "24": 1.0,
+    "25": 1.0,
+    "26": 1.0,
+    "27": 1.0,
+    "28": 1.0,
+    "29": 1.0,
+    "30": 1.0,
+    "31": 1.0,
+    "32": 1.0,
+    "33": 1.0,
+    "34": 1.0,
+    "35": 1.0,
+    "36": 1.0,
+    "37": 1.0,
+    "38": 1.0,
+    "39": 1.0,
+    "40": 1.0,
+    "41": 1.0,
+    "42": 1.0,
+    "43": 1.0,
+    "44": 1.0,
+    "45": 1.0,
+    "46": 1.0,
+    "47": 1.0,
+    "48": 1.0,
+    "49": 1.0,
+    "50": 1.0,
+    "51": 1.0,
+    "52": 1.0,
+    "53": 1.0,
+    "54": 1.0,
+    "55": 1.0,
+    "56": 1.0,
+    "57": 1.0,
+    "58": 1.0,
+    "59": 1.0,
+    "60": 1.0,
+    "61": 1.0,
+    "62": 1.0,
+    "63": 1.0,
+    "64": 1.0,
+    "65": 1.0,
+    "66": 1.0,
+    "67": 1.0,
+    "68": 1.0,
+    "69": 1.0,
+    "70": 1.0,
+    "71": 1.0,
+    "72": 1.0,
+    "73": 1.0,
+    "74": 1.0,
+    "75": 1.0,
+    "76": 1.0,
+    "77": 1.0,
+    "78": 1.0,
+    "79": 1.0,
+    "80": 1.0,
+    "81": 1.0,
+    "82": 1.0,
+    "83": 1.0,
+    "84": 1.0,
+    "85": 1.0,
+    "86": 1.0,
+    "87": 1.0,
+    "88": 1.0,
+    "89": 1.0,
+    "90": 1.0,
+    "91": 1.0,
+    "92": 1.0,
+    "93": 1.0,
+    "94": 1.0,
+    "95": 1.0,
+    "96": 1.0,
+    "97": 1.0,
+    "98": 1.0,
+    "99": 1.0,
+    "100": 1.0,
+    "101": 1.0,
+    "102": 1.0,
+    "103": 1.0,
+    "104": 1.0,
+    "105": 1.0,
+    "106": 1.0,
+    "107": 1.0,
+    "108": 1.0,
+    "109": 1.0,
+    "110": 1.0,
+    "111": 1.0,
+    "112": 1.0
+  },
+  "gods": [
+    {
+      "id": "pages_apppage_apppage",
+      "label": "AppPage",
+      "degree": 50
+    },
+    {
+      "id": "pages_propertiespanelpage_propertiespanelpage",
+      "label": "PropertiesPanelPage",
+      "degree": 32
+    },
+    {
+      "id": "pages_canvaspage_canvaspage",
+      "label": "CanvasPage",
+      "degree": 29
+    },
+    {
+      "id": "pages_headerpage_headerpage",
+      "label": "HeaderPage",
+      "degree": 28
+    },
+    {
+      "id": "pages_basepage_basepage",
+      "label": "BasePage",
+      "degree": 21
+    },
+    {
+      "id": "readme_bac4_standalone",
+      "label": "BAC4 Standalone README",
+      "degree": 17
+    },
+    {
+      "id": "e2e_package_scripts",
+      "label": "scripts",
+      "degree": 16
+    },
+    {
+      "id": "c4_modelling_tool",
+      "label": "C4 Modelling Tool",
+      "degree": 15
+    },
+    {
+      "id": "e2e_tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 14
+    },
+    {
+      "id": "pages_toolbarpage_toolbarpage",
+      "label": "ToolbarPage",
+      "degree": 13
+    }
+  ],
+  "surprises": [
+    {
+      "source": "BAC4 Component Architecture Screenshot",
+      "target": "BAC4 Standalone README",
+      "source_files": [
+        "e2e/docs/screenshots/bac4-component-architecture.png",
+        "README.md"
+      ],
+      "confidence": "AMBIGUOUS",
+      "relation": "references",
+      "why": "ambiguous connection - not explicitly stated in source; crosses file types (doc \u2194 image); connects across different repos/directories; peripheral node `BAC4 Component Architecture Screenshot` unexpectedly reaches hub `BAC4 Standalone README`"
+    },
+    {
+      "source": "Toolbar Component",
+      "target": "C4 Code Level",
+      "source_files": [
+        "src/components/Toolbar.jsx",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (code \u2194 doc); connects across different repos/directories; peripheral node `C4 Code Level` unexpectedly reaches hub `Toolbar Component`"
+    },
+    {
+      "source": "Toolbar Component",
+      "target": "C4 Component Level",
+      "source_files": [
+        "src/components/Toolbar.jsx",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (code \u2194 doc); connects across different repos/directories; peripheral node `C4 Component Level` unexpectedly reaches hub `Toolbar Component`"
+    },
+    {
+      "source": "Toolbar Component",
+      "target": "C4 Container Level",
+      "source_files": [
+        "src/components/Toolbar.jsx",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (code \u2194 doc); connects across different repos/directories; peripheral node `C4 Container Level` unexpectedly reaches hub `Toolbar Component`"
+    },
+    {
+      "source": "Export Utilities Module",
+      "target": "Draw.io Export Format",
+      "source_files": [
+        "src/utils/exportUtils.js",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (code \u2194 doc); connects across different repos/directories; peripheral node `Draw.io Export Format` unexpectedly reaches hub `Export Utilities Module`"
+    }
+  ],
+  "tokens": {
+    "input": 255916,
+    "output": 454545
+  }
+}
